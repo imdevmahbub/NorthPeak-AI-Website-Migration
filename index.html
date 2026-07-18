@@ -1,0 +1,516 @@
+<!-- index.html -->
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>NorthPeak AI — Enterprise AI That Automates Your Business</title>
+  <meta name="description" content="Build intelligent AI agents, automate workflows, manage company knowledge, and accelerate business productivity from one secure, enterprise-grade AI automation platform.">
+  <meta name="keywords" content="AI automation, enterprise AI, workflow automation, knowledge management, AI agents, APIs, enterprise security, analytics dashboards, business productivity, intelligent automation, digital transformation, artificial intelligence platform">
+  <link rel="canonical" href="https://northpeak-ai.rantir.cloud/">
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+  <link rel="preload" as="image" href="https://images.unsplash.com/photo-1559136555-9303baea8ebd?ixlib=rb-4.1.0&q=75&fm=webp&w=1600&h=1000&fit=crop" fetchpriority="high">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Outfit', 'sans-serif'],
+          },
+          colors: {
+            brand: 'var(--brand)',
+            'brand-dark': 'var(--brand-dark)',
+            accent: 'var(--accent)',
+            surface: 'var(--surface)',
+            'surface-raised': 'var(--surface-raised)',
+            text: 'var(--text)',
+            'text-muted': 'var(--text-muted)',
+            border: 'var(--border)',
+          }
+        }
+      }
+    };
+  </script>
+  
+  <link rel="stylesheet" href="styles/tokens.css">
+  <link rel="stylesheet" href="styles/components.css">
+
+  <style>
+    body {
+      background-color: var(--surface);
+      color: var(--text);
+      font-family: 'Outfit', sans-serif;
+    }
+    .gradient-bg {
+      background-image: radial-gradient(circle at 10% 20%, rgba(37, 99, 235, 0.08), transparent 40%),
+                        radial-gradient(circle at 90% 80%, rgba(96, 165, 250, 0.1), transparent 40%);
+    }
+    .grid-pattern {
+        background-image: linear-gradient(rgba(0,0,0,0.03) 1px, transparent 1px), linear-gradient(to right, rgba(0,0,0,0.03) 1px, transparent 1px);
+        background-size: 4rem 4rem;
+    }
+    .floating { animation: float 6s ease-in-out infinite; }
+    .floating-fast { animation: float 5s ease-in-out infinite 0.5s; }
+    .floating-slow { animation: float 8s ease-in-out infinite 1s; }
+    @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
+
+    .cta-gradient {
+        background: linear-gradient(45deg, var(--brand), var(--accent));
+    }
+
+    .pricing-card-popular {
+        border-color: var(--brand);
+        box-shadow: 0 10px 30px -5px rgba(var(--brand-rgb), 0.2);
+    }
+  </style>
+</head>
+<body class="antialiased overflow-x-hidden">
+
+  <header id="header" data-rantir-id="header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300"style=" background-color: #eaeaea;" >
+    <div class="container mx-auto px-4">
+      <nav data-rantir-id="nav-primary" class="flex items-center justify-between h-16 md:h-20 transition-all duration-300">
+        <a href="#" class="flex items-center gap-2 text-xl font-bold text-text" data-rantir-id="logo">
+            <svg width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" class="text-brand"><path d="M4 22L11 12L16 19L20 13L28 22" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="11" cy="12" r="2" fill="currentColor"/><path d="M11 12.5L16 18.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/></svg>
+            <span>NorthPeak AI</span>
+        </a>
+        <div class="hidden lg:flex items-center gap-x-8">
+          <a href="#platform" class="nav-link shadow-[0_0_50px_-12px_currentColor] hover:-translate-y-0.5 hover:scale-[1.02] transition-all duration-200">Platform</a>
+          <a href="#solutions" class="nav-link">Solutions</a>
+          <a href="#integrations" class="nav-link">Integrations</a>
+          <a href="#pricing" class="nav-link">Pricing</a>
+          <a href="#faq" class="nav-link">Resources</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </div>
+        <div class="flex items-center gap-4">
+            <a href="#pricing" class="hidden lg:block btn-primary px-6 py-3" data-rantir-id="cta-start-trial" style="background-color: #6fa1e1;">Start Free Trial</a>
+            <button id="mobile-menu-button" class="lg:hidden p-2" aria-label="Toggle menu">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+            </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <div id="mobile-menu" class="fixed inset-0 bg-black/30 backdrop-blur-sm z-40 hidden lg:hidden">
+      <div class="absolute top-0 right-0 h-full w-full max-w-sm bg-surface p-6 flex flex-col">
+          <div class="flex justify-between items-center mb-8">
+            <a href="#" class="flex items-center gap-2 text-xl font-bold text-text">
+                <svg width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" class="text-brand"><path d="M4 22L11 12L16 19L20 13L28 22" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="11" cy="12" r="2" fill="currentColor"/><path d="M11 12.5L16 18.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/></svg>
+                <span>NorthPeak AI</span>
+            </a>
+            <button id="mobile-menu-close" class="p-2" aria-label="Close menu">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </button>
+          </div>
+          <div class="flex flex-col gap-6 text-lg font-medium">
+              <a href="#platform" class="nav-link nav-link-mobile">Platform</a>
+              <a href="#solutions" class="nav-link nav-link-mobile">Solutions</a>
+              <a href="#integrations" class="nav-link nav-link-mobile">Integrations</a>
+              <a href="#pricing" class="nav-link nav-link-mobile">Pricing</a>
+              <a href="#faq" class="nav-link nav-link-mobile">Resources</a>
+              <a href="#contact" class="nav-link nav-link-mobile">Contact</a>
+          </div>
+          <a href="#pricing" class="btn-primary w-full text-center py-3 mt-auto" data-rantir-id="cta-start-trial-mobile"  style="background-color: #6fa1e1;">Start Free Trial</a>
+      </div>
+  </div>
+
+  <main class="overflow-hidden">
+
+    <section data-rantir-id="hero" class="relative min-h-screen flex items-center pt-24 pb-16 md:pt-32 md:pb-24 gradient-bg">
+      <div class="container mx-auto px-4 z-10">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+          <div class="text-center lg:text-left">
+            <h1 class="reveal text-4xl md:text-6xl font-extrabold tracking-tight leading-tight mb-6" data-rantir-id="hero-headline">
+              Enterprise AI That Automates Your Business.
+            </h1>
+            <p class="reveal text-lg md:text-xl text-text-muted max-w-xl mx-auto lg:mx-0 mb-8" data-rantir-id="hero-subheadline">
+              Build intelligent AI agents, automate workflows, manage company knowledge, and accelerate productivity from one secure platform.
+            </p>
+            <div class="reveal flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4" data-rantir-id="hero-cta-group">
+              <a href="#pricing" class="btn-primary w-full sm:w-auto px-8 py-4" data-rantir-id="cta-hero-start"  style="background-color: #6fa1e1;">Start Free Trial</a>
+              <a href="#contact" class="btn-ghost w-full sm:w-auto px-8 py-4" data-rantir-id="cta-hero-demo" style="background-color: #6fa1e1;">Book a Demo</a>
+            </div>
+            <div class="reveal mt-12" data-rantir-id="hero-stats">
+                <p class="text-sm text-text-muted text-center lg:text-left mb-4">Trusted by teams revolutionizing their workflows</p>
+                <div class="flex justify-center lg:justify-start items-center gap-6 filter grayscale opacity-60">
+                    <svg class="h-6" viewBox="0 0 128 35" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M23.1111 3.5H35.6191V0H20.1511V31.5H23.1111V3.5Z" fill="currentColor"></path><path d="M49.6383 31.5H52.5983V19.3333L61.0543 31.5H64.5023L55.4543 18.5278L64.0103 3.5H60.6503L52.5983 15.6389V3.5H49.6383V31.5Z" fill="currentColor"></path><path d="M86.3263 3.5H89.9263V28.5278C89.9263 30.2222 90.7943 31.5 92.8543 31.5C94.8863 31.5 95.7823 30.25 95.7823 28.5278V3.5H99.3823V28.6944C99.3823 32.25 97.0223 35 92.8543 35C88.6583 35 86.3263 32.25 86.3263 28.6944V3.5Z" fill="currentColor"></path><path d="M104.726 3.5H117.234V0H101.766V31.5H104.726V3.5Z" fill="currentColor"></path><path d="M10.1538 31.5H13.1138V19.3333L21.5698 31.5H25.0178L16.0178 18.5556C19.7858 17.5 21.6578 14.5278 21.6578 10.6111C21.6578 5.66667 19.0978 3.5 14.3938 3.5H10.1538V31.5ZM13.1138 6.44444H14.1778C16.8978 6.44444 18.6978 7.55556 18.6978 10.5C18.6978 13.4444 16.8978 14.5833 14.1778 14.5833H13.1138V6.44444Z" fill="currentColor"></path><path d="M128 3.5V0H117.88V3.5H121.596V31.5H124.556V3.5H128Z" fill="currentColor"></path><path d="M46.7383 17.5C46.7383 25.4167 41.9703 31.5 34.6183 31.5C27.2663 31.5 22.5263 25.4167 22.5263 17.5C22.5263 9.58333 27.2943 3.5 34.6183 3.5C41.9703 3.5 46.7383 9.58333 46.7383 17.5ZM43.7783 17.5C43.7783 11.2778 40.0983 6.44444 34.6183 6.44444C29.1383 6.44444 25.4863 11.2778 25.4863 17.5C25.4863 23.7222 29.1663 28.5556 34.6183 28.5556C40.0983 28.5556 43.7783 23.7222 43.7783 17.5Z" fill="currentColor"></path><path d="M70.1623 31.5H73.1223V19.3333L81.5783 31.5H85.0263L76.0263 18.5556C79.7943 17.5 81.6663 14.5278 81.6663 10.6111C81.6663 5.66667 79.1063 3.5 74.4023 3.5H70.1623V31.5ZM73.1223 6.44444H74.1863C76.9063 6.44444 78.7063 7.55556 78.7063 10.5C78.7063 13.4444 76.9063 14.5833 74.1863 14.5833H73.1223V6.44444Z" fill="currentColor"></path><path d="M0 3.5H12.508V0H-2.98023e-05V31.5H2.96V3.5H0Z" fill="currentColor"></path></svg>
+                    <svg class="h-5" viewBox="0 0 96 26" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M17.3879 20.8172V10.0215C17.3879 5.86021 13.9794 3.2258 9.59231 3.2258C5.2052 3.2258 1.79671 5.86021 1.79671 10.0215V20.8172C1.79671 24.9785 5.2052 27.6129 9.59231 27.6129C13.9794 27.6129 17.3879 24.9785 17.3879 20.8172ZM14.1946 20.8172C14.1946 23.1398 12.2278 24.9785 9.59231 24.9785C6.95683 24.9785 4.99008 23.1398 4.99008 20.8172V10.0215C4.99008 7.69892 6.95683 5.86021 9.59231 5.86021C12.2278 5.86021 14.1946 7.69892 14.1946 10.0215V20.8172Z" fill="currentColor"></path><path d="M35.6309 3.2258H25.045V27.17H28.2384V5.86021H35.6309V3.2258Z" fill="currentColor"></path><path d="M55.8504 27.17H59.0438V3.2258H48.4579V5.86021H55.8504V27.17Z" fill="currentColor"></path><path d="M74.2731 3.2258H63.6872V27.17H66.8805V16.8172H74.2731V14.1828H66.8805V5.86021H74.2731V3.2258Z" fill="currentColor"></path><path d="M94.4926 27.17H97.686V3.2258H87.1001V5.86021H94.4926V27.17Z" fill="currentColor"></path></svg>
+                    <svg class="h-5" viewBox="0 0 115 28" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M11.5312 24.7305C15.6353 24.7305 18.9959 23.1611 21.6133 20.0225L19.2949 18.0674C17.3229 20.2646 14.6211 21.834 11.5312 21.834C6.58203 21.834 3 17.9043 3 12.793C3 7.68164 6.58203 3.75195 11.5312 3.75195C14.6211 3.75195 17.3229 5.32129 19.2949 7.51855L21.6133 5.56348C18.9959 2.4248 15.6353 0.855469 11.5312 0.855469C4.4375 0.855469 0 6.11426 0 12.793C0 19.4717 4.4375 24.7305 11.5312 24.7305Z" fill="currentColor"></path><path d="M41.832 24.332H44.8672V0.5H41.832V24.332Z" fill="currentColor"></path><path d="M59.9023 24.332H62.9375V13.8867H70.7852V11.127H62.9375V2.88672H71.7422V0.126953H59.9023V24.332Z" fill="currentColor"></path><path d="M81.2539 24.332H94.1328V21.5723H84.2891V13.8867H93.1758V11.127H84.2891V2.88672H94.1328V0.126953H81.2539V24.332Z" fill="currentColor"></path><path d="M112.102 24.7305C114.635 24.7305 116.148 23.5156 116.496 21.4355H107.707C107.707 23.5156 109.305 24.7305 112.102 24.7305ZM107.543 19.2832H116.66C116.578 17.373 115.523 16.3242 114.01 15.6992L111.477 14.7227C109.797 14.0137 109.551 13.5938 109.551 12.8848C109.551 12.0078 110.426 11.3828 111.723 11.3828C113.102 11.3828 113.895 11.9238 113.977 12.9727H116.879C116.715 10.4707 114.719 8.98438 111.723 8.98438C108.963 8.98438 106.645 10.4707 106.645 12.8848C106.645 14.7949 107.859 15.9258 110.031 16.7852L112.746 17.834C114.344 18.459 114.672 18.9844 114.672 19.8613C114.672 20.7383 113.617 21.6992 112.102 21.6992C110.422 21.6992 109.547 20.8223 109.465 19.2832H106.562C106.809 22.043 108.963 24.7305 112.102 24.7305Z" fill="currentColor"></path></svg>
+                </div>
+            </div>
+          </div>
+          <div class="relative flex items-center justify-center">
+            <div class="reveal absolute -inset-8 grid-pattern opacity-60 rounded-full"></div>
+            <div class="reveal relative floating w-full max-w-lg aspect-square">
+                <img src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?ixlib=rb-4.1.0&q=75&fm=webp&w=1280&h=1000&fit=crop" 
+                srcset="https://images.unsplash.com/photo-1559136555-9303baea8ebd?ixlib=rb-4.1.0&q=75&fm=webp&w=640&h=500&fit=crop 640w, https://images.unsplash.com/photo-1559136555-9303baea8ebd?ixlib=rb-4.1.0&q=75&fm=webp&w=1280&h=1000&fit=crop 1280w"
+                sizes="(max-width: 1024px) 100vw, 50vw"
+                loading="eager" fetchpriority="high" width="1280" height="1000" alt="Team of professionals collaborating around a computer in a modern office" class="rounded-2xl shadow-2xl w-full h-full object-cover">
+            </div>
+            <div class="reveal floating-slow absolute -bottom-8 -left-8 md:-bottom-12 md:-left-12 card p-4 w-56 glass shadow-xl border border-border" data-rantir-id="hero-card-1">
+                <div class="flex items-center gap-2 mb-2">
+                    <div class="w-8 h-8 rounded-full bg-blue-100 flex items-center justify-center"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-brand"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="m9 12 2 2 4-4"/></svg></div>
+                    <p class="font-semibold">Task Complete</p>
+                </div>
+                <p class="text-sm text-text-muted">Q3 report generated and sent to finance team.</p>
+            </div>
+            <div class="reveal floating-fast absolute -top-8 -right-8 md:-top-12 md:-right-12 card p-4 w-64 glass shadow-xl border border-border" data-rantir-id="hero-card-2">
+                <p class="font-semibold mb-2">New Knowledge Added</p>
+                <div class="flex items-start gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-accent mt-0.5"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="M12 8v4l2 1"/></svg>
+                    <p class="text-sm text-text-muted">Onboarding docs for the new API integration are now live.</p>
+                </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="platform" data-rantir-id="platform" class="py-20 md:py-32">
+      <div class="container mx-auto px-4">
+        <div class="text-center max-w-3xl mx-auto">
+          <h2 class="reveal text-3xl md:text-4xl font-bold tracking-tight">A fully-integrated intelligent automation platform</h2>
+          <p class="reveal text-lg text-text-muted mt-4">NorthPeak AI provides all the tools you need to deploy enterprise-grade AI automation, manage complex workflows, and centralize your company's knowledge base.</p>
+        </div>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mt-16">
+          
+          <div class="reveal card p-8" data-rantir-id="feature-card-automation">
+            <div class="w-12 h-12 bg-blue-100 text-brand rounded-lg flex items-center justify-center mb-5">
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </div>
+            <h3 class="text-xl font-semibold mb-2">AI Automation</h3>
+            <p class="text-text-muted">Automate repetitive digital tasks and complex business processes with powerful, pre-built AI models.</p>
+          </div>
+
+          <div class="reveal card p-8" data-rantir-id="feature-card-agents">
+            <div class="w-12 h-12 bg-blue-100 text-brand rounded-lg flex items-center justify-center mb-5">
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8V4H8"/><rect x="4" y="12" width="8" height="8" rx="2"/><path d="M20 12h-4"/><path d="M16 8h4"/></svg>
+            </div>
+            <h3 class="text-xl font-semibold mb-2">AI Agents</h3>
+            <p class="text-text-muted">Build and deploy autonomous AI agents that can reason, plan, and execute tasks across your systems.</p>
+          </div>
+
+          <div class="reveal card p-8" data-rantir-id="feature-card-knowledge">
+            <div class="w-12 h-12 bg-blue-100 text-brand rounded-lg flex items-center justify-center mb-5">
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            </div>
+            <h3 class="text-xl font-semibold mb-2">Knowledge Management</h3>
+            <p class="text-text-muted">Create a secure, centralized knowledge hub that your AI agents and employees can access instantly.</p>
+          </div>
+
+          <div class="reveal card p-8" data-rantir-id="feature-card-workflow">
+            <div class="w-12 h-12 bg-blue-100 text-brand rounded-lg flex items-center justify-center mb-5">
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v18"/><path d="M18 9v12"/><path d="M12 15V3"/></svg>
+            </div>
+            <h3 class="text-xl font-semibold mb-2">Workflow Builder</h3>
+            <p class="text-text-muted">Visually design, test, and deploy complex automation sequences with our intuitive drag-and-drop interface.</p>
+          </div>
+
+          <div class="reveal card p-8" data-rantir-id="feature-card-security">
+            <div class="w-12 h-12 bg-blue-100 text-brand rounded-lg flex items-center justify-center mb-5">
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3 class="text-xl font-semibold mb-2">Enterprise Security</h3>
+            <p class="text-text-muted">Rely on enterprise-grade security, data privacy controls, and compliance features like SOC 2 and GDPR.</p>
+          </div>
+
+          <div class="reveal card p-8" data-rantir-id="feature-card-analytics">
+            <div class="w-12 h-12 bg-blue-100 text-brand rounded-lg flex items-center justify-center mb-5">
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+            </div>
+            <h3 class="text-xl font-semibold mb-2">Analytics Dashboard</h3>
+            <p class="text-text-muted">Monitor performance, track ROI, and gain insights from comprehensive analytics dashboards.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="solutions" data-rantir-id="solutions" class="py-20 md:py-32 bg-surface-raised">
+        <div class="container mx-auto px-4">
+            <div class="grid lg:grid-cols-2 gap-12 lg:gap-24 items-center">
+                <div class="reveal">
+                    <h2 class="text-3xl md:text-4xl font-bold tracking-tight mb-4">Build, deploy, and monitor in four simple steps</h2>
+                    <p class="text-lg text-text-muted mb-8">Our platform streamlines the entire digital transformation process, from data integration to measuring the impact of your intelligent automation initiatives.</p>
+                    <div class="space-y-8 relative pl-10 border-l-2 border-border">
+                        <div class="absolute -left-[10px] top-2 w-5 h-5 bg-brand rounded-full border-4 border-surface-raised"></div>
+                        <div data-rantir-id="workflow-step-1">
+                            <h3 class="text-xl font-semibold mb-1">1. Connect Data</h3>
+                            <p class="text-text-muted">Securely connect to hundreds of applications and data sources with our pre-built integrations and robust APIs.</p>
+                        </div>
+                        <div data-rantir-id="workflow-step-2">
+                            <h3 class="text-xl font-semibold mb-1">2. Train AI</h3>
+                            <p class="text-text-muted">Train custom AI models on your company data or leverage our extensive library of pre-trained agents for common tasks.</p>
+                        </div>
+                        <div data-rantir-id="workflow-step-3">
+                            <h3 class="text-xl font-semibold mb-1">3. Automate Tasks</h3>
+                            <p class="text-text-muted">Deploy your AI agents to automate workflows, answer queries, and execute multi-step processes 24/7.</p>
+                        </div>
+                        <div data-rantir-id="workflow-step-4">
+                            <h3 class="text-xl font-semibold mb-1">4. Measure Results</h3>
+                            <p class="text-text-muted">Track key metrics like time saved, cost reduction, and accuracy improvements through our real-time analytics dashboards.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="reveal">
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixid=M3w4NzI3OTl8MHwxfHNlYXJjaHwxfHxzb2Z0d2FyZSUyMGRldmVsb3BlciUyMGNvbXB1dGVyfGVufDF8MHx8fDE3ODQyODc4OTJ8MA&ixlib=rb-4.1.0&auto=format&fm=webp&fit=crop&w=1280&q=75" 
+                     srcset="https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixid=M3w4NzI3OTl8MHwxfHNlYXJjaHwxfHxzb2Z0d2FyZSUyMGRldmVsb3BlciUyMGNvbXB1dGVyfGVufDF8MHx8fDE3ODQyODc4OTJ8MA&ixlib=rb-4.1.0&auto=format&fm=webp&fit=crop&q=75&w=640 640w, https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixid=M3w4NzI3OTl8MHwxfHNlYXJjaHwxfHxzb2Z0d2FyZSUyMGRldmVsb3BlciUyMGNvbXB1dGVyfGVufDF8MHx8fDE3ODQyODc4OTJ8MA&ixlib=rb-4.1.0&auto=format&fm=webp&fit=crop&q=75&w=1280 1280w"
+                     sizes="(max-width: 1024px) 100vw, 50vw"
+                     width="1280" height="853" alt="A computer screen showing lines of code, symbolizing software development and automation." class="rounded-2xl shadow-xl w-full object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="integrations" data-rantir-id="integrations" class="py-20 md:py-32">
+        <div class="container mx-auto px-4">
+            <div class="text-center max-w-3xl mx-auto">
+                <h2 class="reveal text-3xl md:text-4xl font-bold tracking-tight">Connect with Everything</h2>
+                <p class="reveal text-lg text-text-muted mt-4">NorthPeak AI seamlessly integrates with the tools your team already uses, from CRMs and ERPs to communication platforms and developer tools.</p>
+            </div>
+            <div class="reveal grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-8 mt-16 max-w-5xl mx-auto items-center text-text-muted">
+                
+                <div class="flex flex-col items-center gap-3 grayscale opacity-75 hover:grayscale-0 hover:opacity-100 transition-all duration-300">
+                    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968949.png" alt="Slack logo" class="h-12 w-12"/>
+                    <span>Slack</span>
+                </div>
+                <div class="flex flex-col items-center gap-3 grayscale opacity-75 hover:grayscale-0 hover:opacity-100 transition-all duration-300">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0dvUdL_ZbNmb2aza3JwiatWVgWWYsmwClpiDMiWJWJQ&s" alt="Google Workspace logo" class="h-12 w-12"/>
+                    <span>Google Workspace</span>
+                </div>
+                <div class="flex flex-col items-center gap-3 grayscale opacity-75 hover:grayscale-0 hover:opacity-100 transition-all duration-300">
+                    <img src="https://d28jzcg6y4v9j1.cloudfront.net/media/social/2024/06/21/thong_tin_ve_microsoft_365_1718987944080.jpg" alt="Microsoft 365 logo" class="h-14 w-12"/>
+                    <span>Microsoft 365</span>
+                </div>
+                <div class="flex flex-col items-center gap-3 grayscale opacity-75 hover:grayscale-0 hover:opacity-100 transition-all duration-300">
+                    <img src="https://cdn.simpleicons.org/hubspot/currentColor" alt="HubSpot logo" class="h-12 w-12"/>
+                    <span>HubSpot</span>
+                </div>
+                <div class="flex flex-col items-center gap-3 grayscale opacity-75 hover:grayscale-0 hover:opacity-100 transition-all duration-300">
+                    <img src="https://media.smallbiztrends.com/2026/02/salesforce-news-salesforce-integrates-slack-and-claude-for-streamlined-ai-workflows-850x478.jpg" alt="Salesforce logo" class="h-12 w-12"/>
+                    <span>Salesforce</span>
+                </div>
+                <div class="flex flex-col items-center gap-3 grayscale opacity-75 hover:grayscale-0 hover:opacity-100 transition-all duration-300">
+                    <img src="https://cdn.simpleicons.org/zapier/currentColor" alt="Zapier logo" class="h-12 w-12"/>
+                    <span>Zapier</span>
+                </div>
+                <div class="flex flex-col items-center gap-3 grayscale opacity-75 hover:grayscale-0 hover:opacity-100 transition-all duration-300">
+                    <img src="https://cdn.simpleicons.org/github/currentColor" alt="GitHub logo" class="h-12 w-12"/>
+                    <span>GitHub</span>
+                </div>
+                <div class="flex flex-col items-center gap-3 grayscale opacity-75 hover:grayscale-0 hover:opacity-100 transition-all duration-300">
+                    <img src="https://ih1.redbubble.net/image.4638839778.5100/st,small,507x507-pad,600x600,f8f8f8.jpg" alt="OpenAI logo" class="h-12 w-12"/>
+                    <span>OpenAI</span>
+                </div>
+                <div class="flex flex-col items-center gap-3 grayscale opacity-75 hover:grayscale-0 hover:opacity-100 transition-all duration-300">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg>
+                    <span>REST APIs</span>
+                </div>
+                <div class="flex flex-col items-center gap-3 grayscale opacity-75 hover:grayscale-0 hover:opacity-100 transition-all duration-300">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5v14"/></svg>
+                    <span>And more...</span>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" data-rantir-id="pricing" class="py-20 md:py-32 bg-surface-raised">
+      <div class="container mx-auto px-4">
+        <div class="text-center max-w-3xl mx-auto">
+          <h2 class="reveal text-3xl md:text-4xl font-bold tracking-tight">Pricing that scales with you</h2>
+          <p class="reveal text-lg text-text-muted mt-4">Choose a plan that fits your team's needs. From startups to global enterprises, we've got you covered.</p>
+        </div>
+        <div class="grid lg:grid-cols-3 gap-8 mt-16 max-w-6xl mx-auto items-start">
+          
+          <div class="reveal card p-8 h-full flex flex-col" data-rantir-id="pricing-card-starter">
+            <h3 class="text-lg font-semibold text-brand">Starter</h3>
+            <p class="text-4xl font-bold mt-2 mb-2">$99 <span class="text-base font-normal text-text-muted">/ mo</span></p>
+            <p class="text-text-muted mb-6">For small teams getting started with AI automation.</p>
+            <ul class="space-y-3 text-text-muted mb-8 flex-grow">
+              <li class="flex items-start"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-accent flex-shrink-0 mr-2 mt-1"><polyline points="20 6 9 17 4 12"></polyline></svg><span>10 AI Agents</span></li>
+              <li class="flex items-start"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-accent flex-shrink-0 mr-2 mt-1"><polyline points="20 6 9 17 4 12"></polyline></svg><span>5,000 tasks/month</span></li>
+              <li class="flex items-start"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-accent flex-shrink-0 mr-2 mt-1"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Standard integrations</span></li>
+              <li class="flex items-start"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-accent flex-shrink-0 mr-2 mt-1"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Email support</span></li>
+            </ul>
+            <a href="#" class="btn-ghost w-full text-center py-3">Get Started</a>
+          </div>
+
+          <div class="reveal card p-8 h-full flex flex-col relative pricing-card-popular" data-rantir-id="pricing-card-growth">
+            <div class="absolute top-0 -translate-y-1/2 left-1/2 -translate-x-1/2 bg-brand text-white text-xs font-bold uppercase tracking-wider px-4 py-1 rounded-full">Most Popular</div>
+            <h3 class="text-lg font-semibold text-brand">Growth</h3>
+            <p class="text-4xl font-bold mt-2 mb-2">$499 <span class="text-base font-normal text-text-muted">/ mo</span></p>
+            <p class="text-text-muted mb-6">For growing businesses scaling their automation efforts.</p>
+            <ul class="space-y-3 text-text-muted mb-8 flex-grow">
+              <li class="flex items-start"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-accent flex-shrink-0 mr-2 mt-1"><polyline points="20 6 9 17 4 12"></polyline></svg><span>50 AI Agents</span></li>
+              <li class="flex items-start"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-accent flex-shrink-0 mr-2 mt-1"><polyline points="20 6 9 17 4 12"></polyline></svg><span>25,000 tasks/month</span></li>
+              <li class="flex items-start"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-accent flex-shrink-0 mr-2 mt-1"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Premium integrations</span></li>
+              <li class="flex items-start"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-accent flex-shrink-0 mr-2 mt-1"><polyline points="20 6 9 17 4 12"></polyline></svg><span>API access</span></li>
+              <li class="flex items-start"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-accent flex-shrink-0 mr-2 mt-1"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Priority support</span></li>
+            </ul>
+            <a href="#" class="btn-primary w-full text-center py-3">Start Free Trial</a>
+          </div>
+
+          <div class="reveal card p-8 h-full flex flex-col" data-rantir-id="pricing-card-enterprise">
+            <h3 class="text-lg font-semibold text-brand">Enterprise</h3>
+            <p class="text-4xl font-bold mt-2 mb-2">Custom</p>
+            <p class="text-text-muted mb-6">For large organizations with advanced security and support needs.</p>
+            <ul class="space-y-3 text-text-muted mb-8 flex-grow">
+              <li class="flex items-start"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-accent flex-shrink-0 mr-2 mt-1"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Unlimited AI Agents</span></li>
+              <li class="flex items-start"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-accent flex-shrink-0 mr-2 mt-1"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Custom task volume</span></li>
+              <li class="flex items-start"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-accent flex-shrink-0 mr-2 mt-1"><polyline points="20 6 9 17 4 12"></polyline></svg><span>Advanced security & SSO</span></li>
+              <li class="flex items-start"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-accent flex-shrink-0 mr-2 mt-1"><polyline points="20 6 9 17 4 12"></polyline></svg><span>24/7 dedicated support</span></li>
+            </ul>
+            <a href="#contact" class="btn-ghost w-full text-center py-3">Contact Sales</a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" data-rantir-id="faq" class="py-20 md:py-32">
+        <div class="container mx-auto px-4">
+            <div class="text-center max-w-3xl mx-auto">
+                <h2 class="reveal text-3xl md:text-4xl font-bold tracking-tight">Frequently Asked Questions</h2>
+                <p class="reveal text-lg text-text-muted mt-4">Have questions? We've got answers. If you have other questions, feel free to contact our support team.</p>
+            </div>
+            <div class="reveal max-w-3xl mx-auto mt-16 space-y-4">
+                <div class="accordion-item border-b border-border py-4">
+                    <button class="accordion-header w-full flex justify-between items-center text-left text-lg font-medium">
+                        <span>What is NorthPeak AI?</span>
+                        <svg class="accordion-icon w-5 h-5 transition-transform" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+                    </button>
+                    <div class="accordion-content overflow-hidden max-h-0 transition-all duration-300 ease-in-out">
+                        <p class="pt-3 text-text-muted">NorthPeak AI is an enterprise-grade artificial intelligence platform designed to help businesses automate workflows, build custom AI agents, and manage internal knowledge securely and efficiently.</p>
+                    </div>
+                </div>
+                <div class="accordion-item border-b border-border py-4">
+                    <button class="accordion-header w-full flex justify-between items-center text-left text-lg font-medium">
+                        <span>What kind of tasks can I automate?</span>
+                        <svg class="accordion-icon w-5 h-5 transition-transform" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+                    </button>
+                    <div class="accordion-content overflow-hidden max-h-0 transition-all duration-300 ease-in-out">
+                        <p class="pt-3 text-text-muted">You can automate a wide range of tasks, from simple data entry and customer support routing to complex processes like financial reconciliation, supply chain optimization, and IT service management. If it's a digital process, chances are NorthPeak AI can automate it.</p>
+                    </div>
+                </div>
+                <div class="accordion-item border-b border-border py-4">
+                    <button class="accordion-header w-full flex justify-between items-center text-left text-lg font-medium">
+                        <span>Is my data secure?</span>
+                        <svg class="accordion-icon w-5 h-5 transition-transform" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+                    </button>
+                    <div class="accordion-content overflow-hidden max-h-0 transition-all duration-300 ease-in-out">
+                        <p class="pt-3 text-text-muted">Absolutely. We prioritize enterprise-grade security with features like end-to-end encryption, role-based access control, and compliance with major standards like SOC 2, GDPR, and HIPAA. Your data is never used to train our models.</p>
+                    </div>
+                </div>
+                <div class="accordion-item border-b border-border py-4">
+                    <button class="accordion-header w-full flex justify-between items-center text-left text-lg font-medium">
+                        <span>How long does it take to see results?</span>
+                        <svg class="accordion-icon w-5 h-5 transition-transform" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+                    </button>
+                    <div class="accordion-content overflow-hidden max-h-0 transition-all duration-300 ease-in-out">
+                        <p class="pt-3 text-text-muted">Many of our customers see a positive ROI within the first few weeks. The intuitive workflow builder and pre-built templates allow for fast deployment, meaning you can start automating tasks and improving business productivity almost immediately.</p>
+                    </div>
+                </div>
+                <div class="accordion-item border-b border-border py-4">
+                    <button class="accordion-header w-full flex justify-between items-center text-left text-lg font-medium">
+                        <span>Do I need to be a developer to use it?</span>
+                        <svg class="accordion-icon w-5 h-5 transition-transform" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+                    </button>
+                    <div class="accordion-content overflow-hidden max-h-0 transition-all duration-300 ease-in-out">
+                        <p class="pt-3 text-text-muted">No. NorthPeak AI is designed for both technical and non-technical users. Our visual workflow builder makes it easy for business users to create automations, while developers can leverage our powerful APIs and SDKs for more complex integrations.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- <section id="final-cta" data-rantir-id="final-cta" class="py-20 md:py-32">
+      <div class="container mx-auto px-4">
+        <div class="cta-gradient rounded-2xl p-10 md:p-16 text-center text-white relative overflow-hidden">
+          <div class="absolute -bottom-20 -left-20 w-60 h-60 bg-white/10 rounded-full"></div>
+          <div class="absolute -top-20 -right-20 w-60 h-60 bg-white/10 rounded-full"></div>
+          <div class="relative z-10">
+            <h2 class="reveal text-3xl md:text-4xl font-bold tracking-tight">Ready to Transform Your Business with AI?</h2>
+            <p class="reveal text-lg mt-4 max-w-2xl mx-auto text-blue-100">Join the leading enterprises leveraging NorthPeak AI for intelligent automation and unmatched business productivity.</p>
+            <div class="reveal flex flex-col sm:flex-row items-center justify-center gap-4 mt-8">
+              <a href="#pricing" class="btn-primary bg-white !text-brand w-full sm:w-auto px-8 py-4" data-rantir-id="cta-final-start">Get Started</a>
+              <a href="#contact" class="btn-ghost border-white !text-white hover:bg-white hover:!text-brand w-full sm:w-auto px-8 py-4" data-rantir-id="cta-final-demo">Schedule Demo</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+ -->
+
+ 
+  </main>
+
+  <footer id="contact" data-rantir-id="footer" class="bg-surface-raised pt-20">
+    <div class="container mx-auto px-4" style=" background-color: #eaeaea;">
+        <div class="grid lg:grid-cols-2 gap-16 pb-16">
+            <div>
+                <h3 class="text-2xl font-bold mb-4">Let's get in touch</h3>
+                <p class="text-text-muted mb-8">Have a question or want to see a personalized demo? Fill out the form or use the contact details below. We're here to help you start your AI automation journey.</p>
+                <div class="space-y-4 text-text-muted">
+                    <p class="flex items-center gap-3"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-brand"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg><span>contact@northpeak.ai</span></p>
+                    <p class="flex items-center gap-3"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-brand"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>+1 (555) 123-4567</span></p>
+                    <p class="flex items-center gap-3"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-brand"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span>123 AI Avenue, San Francisco, CA 94107</span></p>
+                </div>
+            </div>
+            <div class="card p-8">
+                <form action="#" method="POST">
+                    <div class="grid sm:grid-cols-2 gap-6">
+                        <div>
+                            <label for="first-name" class="block text-sm font-medium text-text-muted mb-2">First name</label>
+                            <input type="text" name="first-name" id="first-name" class="w-full bg-surface border border-border rounded-lg px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-brand">
+                        </div>
+                        <div>
+                            <label for="last-name" class="block text-sm font-medium text-text-muted mb-2">Last name</label>
+                            <input type="text" name="last-name" id="last-name" class="w-full bg-surface border border-border rounded-lg px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-brand">
+                        </div>
+                        <div class="sm:col-span-2">
+                            <label for="email" class="block text-sm font-medium text-text-muted mb-2">Email</label>
+                            <input type="email" name="email" id="email" class="w-full bg-surface border border-border rounded-lg px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-brand">
+                        </div>
+                         <div class="sm:col-span-2">
+                            <label for="message" class="block text-sm font-medium text-text-muted mb-2">Message</label>
+                            <textarea name="message" id="message" rows="4" class="w-full bg-surface border border-border rounded-lg px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-brand"></textarea>
+                        </div>
+                    </div>
+                    <div class="mt-6">
+                        <button type="submit" class="btn-primary w-full py-3" 
+                        style="background-color: 3380f1;">Send Message</button> 
+                    </div>
+                </form>
+            </div>
+        </div>
+      <div class="border-t border-border py-8">
+        <div class="flex flex-col sm:flex-row justify-between items-center gap-4">
+            <div class="text-sm text-text-muted text-center sm:text-left">&copy; 2026 NorthPeak AI. All rights reserved. Developed by Md. Mahbubur Rahman.</div>
+            <div class="flex items-center gap-4 text-text-muted">
+                <a href="#" class="hover:text-brand"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+                <a href="#" class="hover:text-brand"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-.7 2.1-2 3.4c1.6 1.4 2.8 3.2 2.8 5.2 0 3.9-3.1 7-7 7H6c-3.9 0-7-3.1-7-7 0-2.3 1.2-4.3 3-5.7.9-1.3 2.1-2.4 3.6-3.2 1.6-1.1 3.5-1.7 5.4-1.7 2.2 0 4.3.7 6.1 2.1.5-.6 1.3-1 2.2-1.1.9-.1 1.8.2 2.5.8.4.4.7.9.8 1.5z"/></svg></a>
+                <a href="#" class="hover:text-brand"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></a>
+            </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+<script src="js/navigation.js"></script>
+<script src="js/interactions.js"></script>
+
+<script>
+const _io=new IntersectionObserver((es)=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');_io.unobserve(e.target);}}),{threshold:0.1});document.querySelectorAll('.reveal').forEach(el=>_io.observe(el));
+</script>
+</body>
+</html>
+
